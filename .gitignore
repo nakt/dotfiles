@@ -79,7 +79,6 @@ docs/workflow/memo/
 !.gemini/.gitkeep
 
 **/.claude/settings.local.json
-issues/
 
 # Node (accidental npm init artifacts)
 package.json
