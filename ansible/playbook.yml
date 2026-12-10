@@ -27,6 +27,7 @@
       - glow
       - pandoc
       - chezmoi
+      - hf
 
     homebrew_cask_packages:
       - font-plemol-jp-nf
